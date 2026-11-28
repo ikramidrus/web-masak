@@ -1,23 +1,38 @@
-# Web Aplikasi Berbagi Resep Makanan Masak-U
+# Masak-U - Web Resep Masakan
 
-Web Aplikasi Berbagi Resep Makanan ini adalah sebuah Web Aplikasi yang mempermudah pengguna untuk menemukan inspirasi memasak dan saling berbagi kreasi makanan. Untuk pengguna yang bingung menentukan menu masakan harian dan ingin mempersingkat waktu dalam mencari atau menyimpan ide resep masakan yang praktis.
+Proyek tugas besar kuliah D3 Rekayasa Perangkat Lunak Aplikasi,
+Universitas Telkom.
 
-Web Aplikasi ini di khususkan untuk pengguna seperti:
-1. Semua Mahasiswa
-2. Ibu Rumah Tangga
-3. Penggemar Kuliner
+## Masalah
+Resep masakan tersebar di banyak tempat dan sulit dicari.
+Pengguna juga belum punya wadah untuk berbagi resep sendiri.
 
-Fitur Pengguna
-1. Memasukan / Menambah Resep Makanan
-2. Mengedit Resep Makanan
-3. Menambahkan Resep ke Favorit
-4. Memberi like Pada Resep 
+## Solusi
+Website komunitas resep berbasis PHP dan MySQL. Pengguna dapat
+melihat, membagikan, dan menyimpan resep dari pengguna lain.
 
-### Susunan Tim
+## Hasil
+Fitur utama:
+- Daftar resep dari pengguna lain
+- Filter kategori (Makanan Berat, Makanan Ringan, Minuman)
+- Tambah resep baru beserta foto
+- Like resep
+- Simpan resep favorit
 
-NIM          | Nama                  | Username Github
--------------|-----------------------|----------------
-607062500044 | Muhammad Ikram Idrus  | muhikram2725-hub
-607062500042 | Rafif Mahardika Putra | RafifMahardikaPutra
-6070620xxxx  | Naufal Faturrahman    | Naufal200
+Screenshot:
+<img width="1912" height="911" alt="image" src="https://github.com/user-attachments/assets/82a58ad8-5b00-47b2-9a81-f50aa0674451" />
 
+
+## Teknologi
+- PHP
+- MySQL
+- HTML, CSS, JavaScript
+- XAMPP (Apache + MySQL)
+
+## Cara Menjalankan
+1. Install dan jalankan XAMPP (aktifkan Apache dan MySQL).
+2. Clone repo ini ke folder C:\xampp\htdocs\.
+3. Buka http://localhost/phpmyadmin, buat database baru.
+4. Import file .sql dari folder database/ ke database tersebut.
+5. Sesuaikan koneksi database di file konfigurasi.
+6. Buka http://localhost/4904-tubes-monokotil/ di browser.
